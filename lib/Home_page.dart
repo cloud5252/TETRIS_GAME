@@ -253,7 +253,6 @@ class _gameboardState extends State<gameboard> {
               ),
             ],
           ),
-          const SizedBox(height: 180),
         ],
       ),
     );
